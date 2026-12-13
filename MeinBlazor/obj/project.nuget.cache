@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "F9larBf8/+c=",
+  "success": true,
+  "projectFilePath": "/Users/tavernier/GitHub/Blazor-Test3/MeinBlazor/MeinBlazor.csproj",
+  "expectedPackageFiles": [
+    "/Users/tavernier/.nuget/packages/microsoft.aspnetcore.app.internal.assets/11.0.0/microsoft.aspnetcore.app.internal.assets.11.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
